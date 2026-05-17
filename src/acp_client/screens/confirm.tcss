@@ -1,0 +1,33 @@
+ConfirmScreen {
+    align: center middle;
+    background: $background;
+}
+
+#confirm-container {
+    width: 70;
+    height: auto;
+    background: $surface;
+    border: solid $primary;
+    padding: 1 2;
+}
+
+#confirm-title {
+    margin-bottom: 1;
+}
+
+#confirm-warning {
+    color: $text-warning;
+    margin-bottom: 1;
+}
+
+#confirm-command {
+    background: $surface-darken-1;
+    color: $text;
+    padding: 1;
+    margin-bottom: 1;
+    text-style: italic;
+}
+
+Question {
+    margin-top: 1;
+}

@@ -1,0 +1,17 @@
+identity = "mock.ai"
+name = "Mock Agent"
+short_name = "mock"
+url = "https://mock.ai/"
+protocol = "acp"
+type = "coding"
+description = "A mock agent for testing."
+run_command."*" = "python3 mock_agent.py"
+
+[actions."*".install]
+description = "Install the mock agent"
+command = "pip install ."
+bootstrap_uv = true
+
+help = '''
+# Mock Agent
+'''
